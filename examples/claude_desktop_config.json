@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "mizfatools-api": {
+      "command": "node",
+      "args": ["/absolute/path/to/mizfatools-mcp/src/index.js"],
+      "env": {
+        "MIZFA_API_KEY": "YOUR_API_KEY"
+      }
+    }
+  }
+}

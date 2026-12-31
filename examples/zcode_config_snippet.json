@@ -1,0 +1,15 @@
+{
+  "mcp": {
+    "servers": {
+      "mizfatools-api": {
+        "type": "stdio",
+        "command": "node",
+        "args": ["C:\\path\\to\\mizfatools-mcp\\src\\index.js"],
+        "env": {
+          "MIZFA_API_KEY": "YOUR_API_KEY"
+        },
+        "enabled": true
+      }
+    }
+  }
+}

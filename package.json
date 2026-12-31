@@ -1,0 +1,39 @@
+{
+  "name": "mizfatools-mcp",
+  "version": "1.0.0",
+  "description": "MCP server + CLI for Mizfa Tools SEO API (keyword planner, search volume, tracked domain keywords, related keywords) with built-in rate limiting and expert SEO analytics tools.",
+  "type": "module",
+  "bin": {
+    "mizfatools-mcp": "src/index.js",
+    "mizfa": "src/cli.js"
+  },
+  "main": "src/server.js",
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node test/unit.mjs && node test/smoke.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "seo",
+    "mizfatools",
+    "mizfa",
+    "keyword-research",
+    "search-volume",
+    "rank-tracker",
+    "persian-seo"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  }
+}
